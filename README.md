@@ -34,6 +34,13 @@ Truy cập http://localhost:8501/
 - Slider điều chỉnh ngưỡng hiển thị
 - Histogram phân phối CAM score
 
+## Các file liên quan
+Githun: https://github.com/rob268126/streamlit-mpr-app/   
+Bộ dataset: https://www.kaggle.com/datasets/ahanafabidsazid/3d-cat-images   
+Notebook: https://drive.google.com/file/d/1HgkQxW3sVNPvsPIXMGoMMBwD2H3uHymT/view?usp=sharing  
+Link Demo (Streamlit): https://3dmrimpr.streamlit.app/   
+
+
 ## Ý tưởng thử nghiệm
 Trong thực tế, các bác sĩ không chỉ nhìn một lát cắt (slice) đơn lẻ mà liên tục cuộn chuột qua lại, xoay góc nhìn giữa các mặt phẳng Axial (ngang), Sagittal (dọc giữa) và Coronal (trán) để định hình và tìm tổn thương trong không gian 3D. Ý tưởng trung tâm là mô phỏng cách bác sĩ chẩn đoán hình ảnh xoay đa mặt phẳng để quan sát tổn thương từ nhiều góc nhìn khác nhau, đồng thời tận dụng mối liên hệ giữa các slices có chứa dấu hiệu bất thường.
 
